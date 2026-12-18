@@ -1,0 +1,6 @@
+{
+  "name": "AgriSmart AI – Smart Crop Recommendation System",
+  "description": "AI-powered agricultural decision support platform recommending suitable crops from soil nutrients, climate, weather forecasts, and local farming conditions.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
