@@ -113,6 +113,13 @@ Save a recommendation to local history and reopen or delete it through the histo
 
 ## Architecture
 
+![AgriSmart AI system architecture](docs/images/agrismart-system-architecture.png)
+
+*System architecture, data flow, storage, optional integrations, and technology stack.*
+
+<details>
+<summary>Text representation</summary>
+
 ```mermaid
 flowchart LR
     User[Farmer / Advisor / Reviewer] --> UI[React 19 + TypeScript]
@@ -126,6 +133,8 @@ flowchart LR
     Trainer[Training pipeline] --> Dataset[Curated CSV dataset]
     Dataset --> Model
 ```
+
+</details>
 
 ### Runtime flow
 
